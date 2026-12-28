@@ -10,14 +10,14 @@
 ```text
 OpenHiringChallenge-Zoho-SD-Cloud2026/
 ├── README.md
-└── Week-1/
+└── week_01/
     ├── README.md
-    ├── Day-1/   # Programming & logic baseline
-    ├── Day-2/   # IDE, C++ compiler, and Git verification
-    ├── Day-3/   # Variables, data types, and I/O
-    ├── Day-4/   # Conditional and loop exercises
-    ├── Day-5/   # Week 1 baseline results
-    └── evidence/
+    ├── day_01_baseline/       # Programming & logic baseline
+    ├── day_02_setup/          # IDE, C++ compiler, and Git verification
+    ├── day_03_variables_io/   # Variables, data types, and I/O
+    ├── day_04_control_flow/   # Conditional and loop tasks
+    ├── day_05_summary/        # Week 1 summary notes
+    └── artifacts/             # Execution outputs and screenshots
 ```
 
 ---
@@ -26,22 +26,22 @@ OpenHiringChallenge-Zoho-SD-Cloud2026/
 
 | Day | Topic | Files | Status |
 | :--- | :--- | :--- | :--- |
-| Day 1 | Baseline Assessment | `baseline_assessment.cpp`, `learning_log.md` | Done |
-| Day 2 | Environment Setup | `hello_verify.cpp`, `environment_setup.md` | Done |
-| Day 3 | Variables & I/O | `variables_and_types.cpp`, `io_practice.cpp` | Done |
-| Day 4 | Conditionals & Loops | `conditional_loop_exercises.cpp` | Done |
-| Day 5 | Baseline Results | `baseline_results.md` | Done |
+| Day 1 | Baseline Assessment | `logic_warmup.cpp`, `day1_notes.md` | Done |
+| Day 2 | Environment Setup | `compiler_check.cpp`, `setup_notes.md` | Done |
+| Day 3 | Variables & I/O | `primitive_types.cpp`, `console_io.cpp` | Done |
+| Day 4 | Conditionals & Loops | `loop_branch_tasks.cpp` | Done |
+| Day 5 | Summary | `week1_report_notes.md` | Done |
 
 ---
 
 ## Quick Run
 
 ```bash
-g++ -std=c++17 Week-1/Day-1/baseline_assessment.cpp -o d1.exe && ./d1.exe
-g++ -std=c++17 Week-1/Day-2/hello_verify.cpp -o d2.exe && ./d2.exe
-g++ -std=c++17 Week-1/Day-3/variables_and_types.cpp -o d3v.exe && ./d3v.exe
-g++ -std=c++17 Week-1/Day-3/io_practice.cpp -o d3i.exe && ./d3i.exe
-g++ -std=c++17 Week-1/Day-4/conditional_loop_exercises.cpp -o d4.exe && ./d4.exe
+g++ -std=c++17 week_01/day_01_baseline/logic_warmup.cpp -o d1.exe && ./d1.exe
+g++ -std=c++17 week_01/day_02_setup/compiler_check.cpp -o d2.exe && ./d2.exe
+g++ -std=c++17 week_01/day_03_variables_io/primitive_types.cpp -o d3v.exe && ./d3v.exe
+g++ -std=c++17 week_01/day_03_variables_io/console_io.cpp -o d3i.exe && ./d3i.exe
+g++ -std=c++17 week_01/day_04_control_flow/loop_branch_tasks.cpp -o d4.exe && ./d4.exe
 ```
 
 **Tools:** C++17 (`g++` MinGW) · VS Code · Git
