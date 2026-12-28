@@ -1,4 +1,4 @@
-# Week 1 – Zoho Coding Challenges
+# Week 1 – Challenge 22: Coding / hiring challenges
 
 **Goal:** Practise C++17 fundamentals, verify compiler & Git setup, and record baseline results.
 

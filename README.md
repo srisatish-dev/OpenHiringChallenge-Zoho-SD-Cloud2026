@@ -1,7 +1,6 @@
-# OpenHiringChallenge – Zoho Coding Challenges
+# Challenge 22: Coding / hiring challenges
 
-**Challenge:** Challenge 22 – Coding / Hiring Challenges  
-**Organizer:** Zoho | **Domain:** Software Development & Cloud Technologies
+**Organizer:** Zoho | **Domain:** Domain 2 – Software Development & Cloud Technologies
 
 ---
 
