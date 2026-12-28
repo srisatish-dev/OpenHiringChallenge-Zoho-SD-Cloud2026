@@ -1,15 +1,27 @@
-#include <iomanip>
 #include <iostream>
 #include <string>
+using namespace std;
 
 int main() {
-    std::string name = "Satish";
-    int solved = 5;
-    double hours = 2.5;
-    double rate = solved / hours;
+    string name;
+    int solved;
+    double hours;
 
-    std::cout << std::fixed << std::setprecision(2);
-    std::cout << "Developer: " << name << " | Problems: " << solved
-              << " | Hours: " << hours << " | Rate: " << rate << " problems/hr\n";
+    cout << "Enter developer name: ";
+    getline(cin, name);
+
+    cout << "Enter problems solved: ";
+    cin >> solved;
+
+    cout << "Enter hours spent: ";
+    cin >> hours;
+
+    if (hours > 0) {
+        cout << "Rate: " << solved / hours << " problems/hr" << endl;
+    } else {
+        cout << "Hours must be greater than zero." << endl;
+    }
+
+    cout << "Developer: " << name << " | Problems: " << solved << " | Hours: " << hours << endl;
     return 0;
 }
