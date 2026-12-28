@@ -1,4 +1,3 @@
-// Day 1: Baseline Assessment in Programming and Logic (C++17)
 #include <cassert>
 #include <iostream>
 #include <vector>
@@ -12,24 +11,19 @@ int sumEvenIndices(const std::vector<int>& nums) {
 }
 
 int countDivisibleBy(int limit, int divisor) {
-    if (divisor <= 0 || limit < 1) {
-        return 0;
-    }
     return limit / divisor;
 }
 
 int main() {
     std::vector<int> sample = {10, 25, 30, 45, 50};
-    int evenIdxSum = sumEvenIndices(sample);
+    int evenSum = sumEvenIndices(sample);
     int divCount = countDivisibleBy(100, 7);
 
-    assert(evenIdxSum == 90);  // 10 + 30 + 50
-    assert(divCount == 14);    // 7, 14, ..., 98
+    assert(evenSum == 90);
+    assert(divCount == 14);
 
-    std::cout << "Day 1 Baseline Assessment (C++)\n";
-    std::cout << "----------------------------------------\n";
-    std::cout << "Sum of even-indexed elements: " << evenIdxSum << "\n";
-    std::cout << "Count of 1..100 divisible by 7: " << divCount << "\n";
-    std::cout << "All Day 1 baseline checks passed.\n";
+    std::cout << "Day 1 Baseline Assessment\n";
+    std::cout << "Sum of even indices: " << evenSum << "\n";
+    std::cout << "Count 1..100 divisible by 7: " << divCount << "\n";
     return 0;
 }

@@ -1,7 +1,0 @@
-*.exe
-*.o
-*.out
-*.obj
-.vscode/
-.DS_Store
-Thumbs.db

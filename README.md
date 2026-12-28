@@ -24,7 +24,6 @@ This repository documents my independent work for **Challenge 22 – Coding / Hi
 ## 5. Repository Directory Structure
 ```text
 OpenHiringChallenge-Zoho-SD-Cloud2026/
-├── .gitignore
 ├── README.md
 └── Week-1/
     ├── README.md
@@ -65,7 +64,7 @@ Compile and run any Week 1 program using `g++`:
 g++ -std=c++17 -Wall -Wextra Week-1/Day-1/baseline_assessment.cpp -o baseline.exe && ./baseline.exe
 g++ -std=c++17 -Wall -Wextra Week-1/Day-2/hello_verify.cpp -o hello_verify.exe && ./hello_verify.exe
 g++ -std=c++17 -Wall -Wextra Week-1/Day-3/variables_and_types.cpp -o vars.exe && ./vars.exe
-g++ -std=c++17 -Wall -Wextra Week-1/Day-3/io_practice.cpp -o io.exe && ./io.exe --demo
+g++ -std=c++17 -Wall -Wextra Week-1/Day-3/io_practice.cpp -o io.exe && ./io.exe
 g++ -std=c++17 -Wall -Wextra Week-1/Day-4/conditional_loop_exercises.cpp -o exercises.exe && ./exercises.exe
 ```
 
