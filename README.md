@@ -15,8 +15,7 @@ OpenHiringChallenge-Zoho-SD-Cloud2026/
     ├── day_02_setup/          # IDE, C++ compiler, and Git verification
     ├── day_03_variables_io/   # Variables, data types, and I/O
     ├── day_04_control_flow/   # Conditional and loop tasks
-    ├── day_05_summary/        # Week 1 summary notes
-    └── artifacts/             # Execution outputs and screenshots
+    └── day_05_summary/        # Week 1 summary notes
 ```
 
 ---
